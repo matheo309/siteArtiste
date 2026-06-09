@@ -9,6 +9,155 @@
     <title>Document</title>
 </head>
 <body>
+<!-- ========== NAVIGATION ========== -->
+<nav class="navbar">
+    <div class="nav-brand">DIMTATOO</div>
+    <ul class="nav-links">
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#apropos">À Propos</a></li>
+        <li><a href="#galerie">Galerie</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta">CONTACT</a>
 
+    <!-- Bouton burger — visible uniquement sur mobile -->
+    <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+</nav>
+
+<!-- Menu mobile overlay -->
+<div class="mobile-menu" aria-hidden="true">
+    <ul class="mobile-links">
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#apropos">À Propos</a></li>
+        <li><a href="#galerie">Galerie</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</div>
+
+<!-- ========== HERO ========== -->
+<section class="hero" id="accueil">
+    <!-- Filigrane en arrière-plan -->
+    <div class="hero-watermark">Dimitri</div>
+
+    <div class="hero-content">
+        <p class="hero-sub">Artiste Tatoueur</p>
+        <h1 class="hero-title">DIMTATOO</h1>
+    </div>
+
+    <!-- Icônes réseaux sociaux -->
+    <div class="hero-socials">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-tiktok"></i></a>
+    </div>
+</section>
+
+<!-- ========== À PROPOS ========== -->
+<section class="about" id="apropos">
+    <div class="about-image">
+        <!-- Remplace le src par ta vraie photo -->
+        <img src="dimitri.jpg" alt="Dimitri Luts" />
+    </div>
+    <div class="about-content">
+        <h2 class="about-name">DIMITRI LUTS</h2>
+        <p class="about-text">
+            Dimitri Luts, créateur du salon Dimtatoo, formé aux beaux-arts
+            à Saint-Luc Tournai, reconverti en tatoueur professionnel en
+            2016, il a choisi d'abord pratiquer la thérapie réparatrice
+            du sein avant de s'établir comme artiste complet. Sa
+            philosophie : le tatouage comme outil d'expression
+            émotionnelle et de reconstruction personnelle.
+        </p>
+        <!-- Carte de visite / Encart signature -->
+        <div class="about-card">
+            <div class="card-deco">❧</div>
+            <p class="card-italic">Dimtatoo</p>
+            <p class="card-title">Le Dessin Graphite</p>
+            <div class="card-deco">❧</div>
+        </div>
+    </div>
+</section>
+
+<!-- ========== GALERIE ========== -->
+<section class="gallery" id="galerie">
+    <div class="gallery-track">
+        <!-- Remplace les src par tes vraies images de tatouages -->
+        <div class="gallery-item"><img src="IMG_3930.png" alt="Tatouage 1" /></div>
+        <div class="gallery-item"><img src="IMG_3931.png" alt="Tatouage 2" /></div>
+        <div class="gallery-item"><img src="IMG_3932.jpg" alt="Tatouage 3" /></div>
+        <div class="gallery-item"><img src="IMG_3979.png" alt="Tatouage 4" /></div>
+        <div class="gallery-item"><img src="IMG_3980.png" alt="Tatouage 5" /></div>
+        <div class="gallery-item"><img src="IMG_3981.png" alt="Tatouage 5" /></div>
+    </div>
+    <button class="gallery-btn prev" aria-label="Précédent">&#8592;</button>
+    <button class="gallery-btn next" aria-label="Suivant">&#8594;</button>
+</section>
+
+<!-- ========== CONTACT ========== -->
+<section class="contact" id="contact">
+    <div class="contact-info">
+        <h3 class="contact-heading">CONTACT</h3>
+        <ul class="contact-list">
+            <li>
+                <i class="fas fa-map-marker-alt"></i>
+                <span>Rue de l'Industrie 3, 1400 Nivelles, Belgique</span>
+            </li>
+            <li>
+                <i class="fas fa-envelope"></i>
+                <span>dimtatoo@hotmail.com</span>
+            </li>
+            <li>
+                <i class="fas fa-phone"></i>
+                <span>0479 / 76 . 22 . 25</span>
+            </li>
+        </ul>
+    </div>
+
+    <form class="contact-form" onsubmit="return false;">
+        <input type="text" placeholder="Nom" name="nom" required />
+        <input type="email" placeholder="E-mail" name="email" required />
+        <textarea placeholder="Message" name="message" rows="5" required></textarea>
+        <button type="submit" class="form-btn">Envoyer</button>
+    </form>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer class="footer">
+    <div class="footer-col footer-nav">
+        <ul>
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#apropos">À Propos</a></li>
+            <li><a href="#galerie">Galerie</a></li>
+        </ul>
+    </div>
+
+    <div class="footer-col footer-contact">
+        <h4>CONTACT</h4>
+        <p><i class="fas fa-map-marker-alt"></i> Rue de l'Industrie 3, 1400 Nivelles, Belgique</p>
+        <p><i class="fas fa-envelope"></i> dimtatoo@hotmail.com</p>
+        <p><i class="fas fa-phone"></i> 0479 / 76 . 22 . 25</p>
+    </div>
+
+    <div class="footer-col footer-social">
+        <h4>SUIVEZ-MOI</h4>
+        <div class="footer-social-icons">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+    </div>
+</footer>
+
+<!-- ========== LIGHTBOX ========== -->
+<div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" aria-label="Fermer">&times;</button>
+    <button class="lightbox-prev" aria-label="Précédent">&#8592;</button>
+    <img class="lightbox-img" src="" alt="Tatouage en plein écran" />
+    <button class="lightbox-next" aria-label="Suivant">&#8594;</button>
+</div>
+
+<script src="script.js"></script>
 </body>
 </html>
